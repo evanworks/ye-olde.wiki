@@ -11,7 +11,7 @@
 - [Eatery](Eatery)
 - [Hut](Hut)
 - [Metalsmith](Metalsmith)
-- [Shady](Shady)
+- [Shady](Shady-Corner)
 - [The Beloved Scroll Shop](The-Beloved-Scroll-Shop)
 - [Potion Shop](Potion-Shop)
 
