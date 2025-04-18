@@ -1,5 +1,7 @@
 # Claymore
-XXXXXXXX
+
+Added to the game after the developer played Tears of the Kingdom
+
 ## Stats
 **File:** claymore
 
@@ -10,3 +12,5 @@ XXXXXXXX
 **Actions:** 0
 
 **Price:** 13
+
+![Claymore](https://raw.githubusercontent.com/evanworks/ye-olde/refs/heads/main/res/img/attack/claymore.png)
