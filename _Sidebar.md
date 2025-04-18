@@ -16,3 +16,15 @@
 - [Potion Shop](Potion-Shop)
 
 </details>
+
+<details>
+<summary><h2>Cards</h2></summary>
+
+<details>
+<summary><h3>Attack</h3></summary>
+
+-[Rusty Sword](Rusty-Sword)
+
+</details>
+
+</details>
