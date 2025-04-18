@@ -82,6 +82,6 @@ XXXXXXXX
 
 **Damage:** 19
 
-**Actions:** +1
+**Actions:** 0
 
 **Price:** 13
