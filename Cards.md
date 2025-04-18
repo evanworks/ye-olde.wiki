@@ -1,4 +1,4 @@
-**File:**rustySword****
+**File:** rustySword
 
-**Name:**Rusty Sword****
+**Name:** Rusty Sword
 
