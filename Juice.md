@@ -8,7 +8,7 @@ The first food item added to the game.
 
 **Name:** Juice
 
-**actions:** +1
+**Actions:** +1
 
 **Heals:** 10% total
 
