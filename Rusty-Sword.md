@@ -13,4 +13,4 @@ The most basic attack card that deals 5 damage. A comment from the developer sta
 
 **Price:** 3
 
-!(Rusty Sword)[https://raw.githubusercontent.com/evanworks/ye-olde/refs/heads/main/res/img/attack/rustySword.png]
+![Rusty Sword](https://raw.githubusercontent.com/evanworks/ye-olde/refs/heads/main/res/img/attack/rustySword.png)
