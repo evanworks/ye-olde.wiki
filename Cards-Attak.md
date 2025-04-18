@@ -12,6 +12,7 @@ The most basic attack card that deals 5 damage. A comment from the developer sta
 **Price:** 3
 
 
+
 # Sword
 XXXXXXXX
 ## Stats
@@ -26,6 +27,7 @@ XXXXXXXX
 **Price:** 6
 
 
+
 # Scimitar
 XXXXXXXX
 ## Stats
@@ -38,6 +40,7 @@ XXXXXXXX
 **Actions:** +1
 
 **Price:** 12
+
 
 
 # Rusty Bow
