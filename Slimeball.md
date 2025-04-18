@@ -1,0 +1,15 @@
+# Slimeball
+
+## Stats
+
+**File:** slimeball
+
+**Name:** Slimeball
+
+**Actions:** 0
+
+**Price:** 6
+
+**Action:** 'Triggers first played attack card twice
+
+![slimeball](https://raw.githubusercontent.com/evanworks/ye-olde/refs/heads/main/res/img/food/slimeball.png)
