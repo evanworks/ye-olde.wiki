@@ -5,8 +5,8 @@ XXXXXXXX
 
 **Name:** Longbow
 
-**Damage:** 18
+**Damage:** 16
 
 **Actions:** +1
 
-**Price:** 15
+**Price:** 16
