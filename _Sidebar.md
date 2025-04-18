@@ -1,5 +1,5 @@
 <details>
-<summary><h2>Shops</h2></summary>
+<summary>Shops</summary>
 
 - [First Market Stall](First-Market-Stall)
 - [Market Stall](Market-Stall)
@@ -18,10 +18,10 @@
 </details>
 
 <details>
-<summary><h2>Cards</h2></summary>
+<summary>Cards</summary>
 
 <details>
-<summary><h3>Attack</h3></summary>
+<summary>Attack</summary>
 
 - [Rusty Sword](Rusty-Sword)
 - [Sword](Sword)
@@ -34,6 +34,13 @@
 - [Hylian Shield](Hylian-Shield)
 - [Flint](flint)
 - [Gem](Gem)
+
+</details>
+
+<details>
+<summary>Magic</summary>
+
+- [Slimeball](Slimeball)
 
 </details>
 
