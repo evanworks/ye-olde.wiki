@@ -1,5 +1,7 @@
 # Tomato
 
+A little bit brighter than the tomato. Can push health above the maximum.
+
 ## Stats
 
 **File:** tomato
