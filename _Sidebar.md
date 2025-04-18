@@ -23,7 +23,8 @@
 <details>
 <summary><h3>Attack</h3></summary>
 
--[Rusty Sword](Rusty-Sword)
+- [Rusty Sword](Rusty-Sword)
+- [Sword](Sword)
 
 </details>
 
