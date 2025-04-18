@@ -1,12 +1,14 @@
 # Juice
 
+The first food item added to the game.
+
 ## Stats
 
 **File:** juice
 
 **Name:** Juice
 
-**Actions:** +1
+**actions:** +1
 
 **Heals:** 10% total
 
