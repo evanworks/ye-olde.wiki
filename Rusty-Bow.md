@@ -9,4 +9,4 @@ XXXXXXXX
 
 **Actions:** +1
 
-**Price:** 8
+**Price:** 12
