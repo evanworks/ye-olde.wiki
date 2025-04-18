@@ -1,5 +1,5 @@
 <details>
-<summary><h1>Shops</h1></summary>
+<summary><h2>Shops</h2></summary>
 
 - [First Market Stall](First-Market-Stall)
 
