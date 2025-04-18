@@ -6,7 +6,7 @@
 
 **Name:** Tomato
 
-**actions:** 0
+**Actions:** 0
 
 **Heals:** 60% total
 
