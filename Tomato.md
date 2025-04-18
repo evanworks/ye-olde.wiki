@@ -1,6 +1,6 @@
 # Tomato
 
-A little bit brighter than the tomato. Can push health above the maximum.
+A little bit brighter than the carrot. Can push health above the maximum.
 
 ## Stats
 
