@@ -100,3 +100,33 @@ XXXXXXXX
 **Actions:** 0
 
 **Price:** 19
+
+
+
+# Shield
+XXXXXXXX
+## Stats
+**File:** shield
+
+**Name:** Shield
+
+**Damage:** 0
+
+**Actions:** +2
+
+**Price:** 14
+
+
+
+# Hylian Shield
+XXXXXXXX
+## Stats
+**File:** hylianShield
+
+**Name:** Hylian Shield
+
+**Damage:** 0
+
+**Actions:** +3
+
+**Price:** 60
