@@ -1,5 +1,5 @@
 <details>
-<summary>Shops</summary>
+<summary><b>Shops</b></summary>
 
 - [First Market Stall](First-Market-Stall)
 - [Market Stall](Market-Stall)
@@ -18,7 +18,7 @@
 </details>
 
 <details>
-<summary>Cards</summary>
+<summary><b>Cards</b></summary>
 
 <details>
 <summary>Attack</summary>
@@ -36,7 +36,6 @@
 - [Gem](Gem)
 
 </details>
-
 <details>
 <summary>Magic</summary>
 
