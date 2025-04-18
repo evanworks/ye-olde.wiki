@@ -13,3 +13,5 @@
 **Can Overflows:** No
 
 **Price:** $3
+
+![Juice](https://raw.githubusercontent.com/evanworks/ye-olde/refs/heads/main/res/img/food/juice.png)
