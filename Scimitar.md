@@ -5,8 +5,8 @@ XXXXXXXX
 
 **Name:** Scimitar
 
-**Damage:** 11
+**Damage:** 15
 
 **Actions:** +1
 
-**Price:** 12
+**Price:** 15
