@@ -6,7 +6,7 @@
 
 **Name:** Potato
 
-**actions:** 
+**actions:** 0
 
 **Heals:** 100% total
 
