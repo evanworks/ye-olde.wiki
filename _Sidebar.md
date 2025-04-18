@@ -16,6 +16,7 @@
 - [Potion Shop](Potion-Shop)
 
 </details>
+<hr/>
 <details>
 <summary><b>Cards</b></summary>
 <details>
