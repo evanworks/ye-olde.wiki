@@ -25,6 +25,12 @@
 
 - [Rusty Sword](Rusty-Sword)
 - [Sword](Sword)
+- [Scimitar](Scimitar)
+- [Rusty Bow](Rusty-Bow)
+- [Longbow](Longbow)
+- [Claymore](Claymore)
+- [Mace](Mace)
+- [Mace](Mace)
 
 </details>
 
