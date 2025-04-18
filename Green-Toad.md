@@ -1,0 +1,14 @@
+# Green Toad
+
+## Stats
+
+**File:** greenToad
+
+**Name:** Green Toad
+**Actions:** +1
+
+**Price:** $6
+
+**Action:** Repeat the least expensive attack card and earn half of its cost
+
+![greentoad](https://raw.githubusercontent.com/evanworks/ye-olde/refs/heads/main/res/img/magic/greentoad.png)
