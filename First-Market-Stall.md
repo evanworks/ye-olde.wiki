@@ -15,4 +15,4 @@ Same visual as the Market Stall, but with less expensive loot.
 | Rusty Bow | Slimeball | 
 | Sword | Bone | 
 
-**XP Requirement: ** Less than 2
+**XP Requirement:** Less than 2
