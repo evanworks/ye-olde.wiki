@@ -1,5 +1,7 @@
 # Carrot
 
+The end looks like a weird skinny toe?
+
 ## Stats
 
 **File:** carrot
