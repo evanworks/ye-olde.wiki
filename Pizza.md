@@ -1,5 +1,7 @@
 # Pizza
 
+Its grey text says 'Greasy.'
+
 ## Stats
 
 **File:** pizza
