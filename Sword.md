@@ -1,5 +1,7 @@
 # Sword
-XXXXXXXX
+
+Better version of the sword. The first card added to the game.
+
 ## Stats
 **File:** sword
 
@@ -10,3 +12,5 @@ XXXXXXXX
 **Actions:** +1
 
 **Price:** 6
+
+![Rusty Sword](https://raw.githubusercontent.com/evanworks/ye-olde/refs/heads/main/res/img/attack/sword.png)
