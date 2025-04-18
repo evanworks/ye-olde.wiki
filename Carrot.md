@@ -6,7 +6,7 @@
 
 **Name:** Carrot
 
-**actions:** 0
+**Actions:** 0
 
 **Heals:** 30% total
 
