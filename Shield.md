@@ -1,5 +1,7 @@
 # Shield
-XXXXXXXX
+
+Gives an addition action, allowing, say, an Eyeball and a Slimeball to be played together.
+
 ## Stats
 **File:** shield
 
@@ -10,3 +12,5 @@ XXXXXXXX
 **Actions:** +2
 
 **Price:** 14
+
+![Shield](https://raw.githubusercontent.com/evanworks/ye-olde/refs/heads/main/res/img/attack/shield.png)
