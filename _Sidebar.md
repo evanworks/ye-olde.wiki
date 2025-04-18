@@ -3,7 +3,7 @@
 
 - [First Market Stall](First-Market-Stall)
 - [Market Stall](Market-Stall)
-- [Old Tavern](Old Tavern)
+- [Old Tavern](Old-Tavern)
 - [Blacksmith](Blacksmith)
 - [Farmer's Market](Farmers-Market)
 
