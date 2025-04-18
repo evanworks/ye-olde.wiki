@@ -21,6 +21,7 @@
 <summary><b>Cards</b></summary>
 <details>
 <summary>Attack</summary>
+
 - [Rusty Sword](Rusty-Sword)
 - [Sword](Sword)
 - [Scimitar](Scimitar)
@@ -32,10 +33,13 @@
 - [Hylian Shield](Hylian-Shield)
 - [Flint](flint)
 - [Gem](Gem)
+
 </details>
 <details>
 <summary>Magic</summary>
+
 - [Slimeball](Slimeball)
+
 </details>
 
 </details>
