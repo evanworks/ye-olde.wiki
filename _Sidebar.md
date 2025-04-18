@@ -38,6 +38,26 @@
 <summary>Magic</summary>
 
 - [Slimeball](Slimeball)
+- [Red Slimeball](Red-Slimeball)
+- [Green Toad](Green-Toad)
+- [Bone](Bone)
+- [Skull](Skull)
+- [Eyeball](Eyeball)
+- [Forge](Forge)
+- [Talon](Talon)
+- [Bomb](Bomb)
+- [Poison](Poison)
+- [Bitter Poison](Poison)
+- [Pale Poison](Poison)
+- [Bag](Bag)
+- [Big Bag](Big-Bag)
+- [Green Bag](Green-Bag)
+- [Violet Bag](Violet-Bag)
+- [Crimson Bag](Crimson-Bag)
+- [Scroll I](Scroll-I)
+- [Scroll II](Scroll-II)
+- [Scroll III](Scroll-III)
+- [Scroll IV](Scroll-IV)
 
 </details>
 
