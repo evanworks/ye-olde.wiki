@@ -10,6 +10,6 @@
 
 **Price:** $6
 
-**Action:** 'Triggers first played attack card twice
+**Abibity:** 'Triggers first played attack card twice
 
 ![slimeball](https://raw.githubusercontent.com/evanworks/ye-olde/refs/heads/main/res/img/magic/slimeball.png)
