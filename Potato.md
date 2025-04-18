@@ -1,6 +1,6 @@
 # Potato
 
-First in the 'on the farm' series. Characterized by its rugged outline
+First in the 'on the farm' series. Characterized by its rugged outline.
 
 ## Stats
 
