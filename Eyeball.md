@@ -2,8 +2,7 @@
 
 ## Stats
 
-**File:** eyeball  ![eyeball](https://raw.githubusercontent.com/evanworks/ye-olde/refs/heads/main/res/img/magic/eyeball.png)
-
+**File:** eyeball
 
 **Name:** Eyeball
 
@@ -12,3 +11,5 @@
 **Price:** $15
 
 **Ability:** mimics the enemy's attack 
+
+![eyeball](https://raw.githubusercontent.com/evanworks/ye-olde/refs/heads/main/res/img/magic/eyeball.png)
