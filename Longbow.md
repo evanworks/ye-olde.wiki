@@ -1,4 +1,4 @@
-# Long Bow
+# LongBow
 XXXXXXXX
 ## Stats
 **File:** longbow
