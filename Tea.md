@@ -6,7 +6,7 @@
 
 **Name:** Tea
 
-**actions:** 0
+**Actions:** 0
 
 **Heals:** 40% total
 
