@@ -11,4 +11,4 @@
 
 **Action:** Repeat the least expensive attack card and earn half of its cost
 
-![greentoad](https://raw.githubusercontent.com/evanworks/ye-olde/refs/heads/main/res/img/magic/greentoad.png)
+![greenToad](https://raw.githubusercontent.com/evanworks/ye-olde/refs/heads/main/res/img/magic/greenToad.png)
