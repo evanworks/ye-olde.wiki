@@ -63,7 +63,12 @@
 <details>
 <summary>Food</summary>
 
-- [Juice][Juice]
+- [Juice](Juice)
+- [Tea](Tea)
+- [Potato](Potato)
+- [Carrot](Carrot)
+- [Tomato](Tomato)
+- [Pizza](Pizza)
 
 </details>
 
