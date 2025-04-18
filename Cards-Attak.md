@@ -11,6 +11,18 @@ The most basic attack card that deals 5 damage. A comment from the developer sta
 
 **Price:** 3
 
-# Mace
+# Sword
+
+## Stats
+**File:** sword
+
+**Name:** Sword
+
+**Damage:** 8
+
+**Actions:** +1
+
+**Price:** 6
+
 
 
