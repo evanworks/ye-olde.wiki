@@ -30,7 +30,10 @@
 - [Longbow](Longbow)
 - [Claymore](Claymore)
 - [Mace](Mace)
-- [Mace](Mace)
+- [Shield](Shield)
+- [Hylian Shield](Hylian-Shield)
+- [Flint](flint)
+- [Gem](Gem)
 
 </details>
 
