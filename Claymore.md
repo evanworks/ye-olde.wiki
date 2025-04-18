@@ -1,6 +1,6 @@
 # Claymore
 
-Added to the game after the developer played Tears of the Kingdom
+Added to the game after the developer played Tears of the Kingdom. The only item with a completely black shadow.
 
 ## Stats
 **File:** claymore
