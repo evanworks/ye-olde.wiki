@@ -55,3 +55,33 @@ XXXXXXXX
 **Actions:** +1
 
 **Price:** 8
+
+
+
+# Long Bow
+XXXXXXXX
+## Stats
+**File:** longbow
+
+**Name:** Longbow
+
+**Damage:** 18
+
+**Actions:** +1
+
+**Price:** 15
+
+
+
+# Claymore
+XXXXXXXX
+## Stats
+**File:** claymore
+
+**Name:** Claymore
+
+**Damage:** 19
+
+**Actions:** +1
+
+**Price:** 13
