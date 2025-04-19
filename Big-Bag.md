@@ -12,4 +12,4 @@
 
 **Ability:** Adds all card slots in the shop. Destroys all other bags owned, so they don't appear in your hand.
 
-![BigBag](https://raw.githubusercontent.com/evanworks/ye-olde/refs/heads/main/res/img/bags/big-Bag.png)
+![BigBag](https://raw.githubusercontent.com/evanworks/ye-olde/refs/heads/main/res/img/bags/bigBag.png)
