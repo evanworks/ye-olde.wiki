@@ -11,4 +11,5 @@
 **Price:** $8
 
 **Ability:** Destroy a select card from your inventory
-![Poison](https://raw.githubusercontent.com/evanworks/ye-olde/refs/heads/main/res/img/magic/poison.png)
+
+![Poison](https://raw.githubusercontent.com/evanworks/ye-olde/refs/heads/main/res/img/potions/poison.png)
