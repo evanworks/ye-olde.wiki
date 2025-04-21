@@ -13,4 +13,4 @@ Rusty version of the bow. Similar in colour to the Rusty Sword
 
 **Price:** 11
 
-![Slime](https://raw.githubusercontent.com/evanworks/ye-olde/refs/heads/main/res/img/magic/slime.png)
+![Rusty Bow](https://raw.githubusercontent.com/evanworks/ye-olde/refs/heads/main/res/img/attack/Rustybow.png)
