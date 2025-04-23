@@ -1,8 +1,10 @@
 <details>
-<summary><b>Shops</b></summary>
+<summary><b>Updates</b></summary>
 
 - [v0.0.0](v0.0.0)
-- [v0.0.0](v0.0.0)
+- [v0.1.0](v0.1.0)
+- [v0.2.0](v0.2.0)
+- [v0.3.0](v0.3.0)
 
 </details>
 <details>
