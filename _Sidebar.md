@@ -1,6 +1,13 @@
 <details>
 <summary><b>Shops</b></summary>
 
+- [v0.0.0](v0.0.0)
+- [v0.0.0](v0.0.0)
+
+</details>
+<details>
+<summary><b>Shops</b></summary>
+
 - [First Market Stall](First-Market-Stall)
 - [Market Stall](Market-Stall)
 - [Old Tavern](Old-Tavern)
